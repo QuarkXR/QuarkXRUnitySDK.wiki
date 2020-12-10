@@ -27,11 +27,9 @@ Internet Access - Require
 The main component of **QuarkXR Unity SDK** is **QuarkXRUnityClientPlugin** which can be found under \Sample Project\Assets\QuarkXRClientPlugin\Common\Plugins\Android. You can access its functionalities via
 three different APIs:
 
-* **TextureAPI** is an interface for accessing the texture which is streamed from a remote server to the QuarkXRUnityClientPlugin.
-
-* **ConnectivityAPI** provides QuarkXR lifecycle events and the ability to connect and disconnect from a QuarkXR server. Both LAN and WAN networks are supported.
-
-* **RemoteUserInputAPI** gives you the ability to send user input (mouse and keyboard) to the streamed desktop.
+* [TextureAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRTextureProvider-Script-(TextureAPI)#textureapi) is an interface for accessing the texture which is streamed from a remote server to the QuarkXRUnityClientPlugin.
+* [ConnectivityAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)#connectivityapi) provides QuarkXR lifecycle events and the ability to connect and disconnect from a QuarkXR server. Both LAN and WAN networks are supported.
+* [RemoteUserInputAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)#remoteuserinputapi) gives you the ability to send user input (mouse and keyboard) to the streamed desktop.
 
 QuarkXR Unity SDK includes sample projects for the following platforms
 
@@ -41,9 +39,9 @@ QuarkXR Unity SDK includes sample projects for the following platforms
 * **QuarkXRViveSample**
 
 
-**TextureAPI** can be assessed via **QuarkXRTextureProvider.cs** which can be found under \Sample Project\Assets\QuarkXRClientPlugin\Common\Scripts.
+[TextureAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRTextureProvider-Script-(TextureAPI)#textureapi) can be assessed via [QuarkXRTextureProvider.cs](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRTextureProvider-Script-(TextureAPI)) which can be found under \Sample Project\Assets\QuarkXRClientPlugin\Common\Scripts.
 
-**ConnectivityAPI** and **RemoteUserInputAPI** can be accessed via **QuarkXRClientPlugin.cs** which also can be found under \Sample Project\Assets\QuarkXRClientPlugin\Common\Scripts.
+[ConnectivityAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)#connectivityapi)and [RemoteUserInputAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)#remoteuserinputapi) can be accessed via [QuarkXRClientPlugin.cs](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)) which also can be found under \Sample Project\Assets\QuarkXRClientPlugin\Common\Scripts.
 
 ## Connecting to a QuarkXR Server
 
