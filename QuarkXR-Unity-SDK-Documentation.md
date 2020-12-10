@@ -1,4 +1,3 @@
-# QuarkXR Unity SDK Documentation
 The following guide is applicable for Android build projects in Unity that are meant to be deployed on Oculus Quest, Vive Focus Plus, PicoVR, and Android phones.
 
 ## Overview
