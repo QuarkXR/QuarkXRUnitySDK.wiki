@@ -32,7 +32,7 @@ Note: OVRBackground is required in order for OVROverlay to work.
 
 This prefab can be found in the QuarkXRPicoSample project under **QuarkXRClientPlugin\Examples\Prefabs** and contains all the necessary components required for visualizing the streamed texture with Pvr_UnitySDKEyeOverlay.
 
-**QuarkXRPVROverlayExamplecontains** three hierarchy game objects:
+**QuarkXRPVROverlayExample** contains three hierarchy game objects:
 
 * QuarkXRPlugin - contains Q**uarkXRClientPlugin.cs** and **QuarkXRTextureProvider.cs**
 * PVROverlay - contains PicoVR Pvr_UnitySDKEyeOverlay script.
