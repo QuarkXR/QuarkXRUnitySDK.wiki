@@ -46,4 +46,4 @@ This prefab uses a standard material with the streamed texture.
 * QuarkXRPlugin - contains **QuarkXRClientPlugin** and **QuarkXRTextureProvider**.
 * VideoPlane - this object contains a plane (mesh filter) and a standard material (QuarkXRSimpleMaterial).
 
-**Note: For best visual fidelity of the streamed desktop, QuarkXR recommends the use of OVROverlay or PVROverlay.**
+**Note: For best visual fidelity of the streamed desktop, QuarkXR recommends the use of OVROverlay or PVROverlay. Each game object included in the prefabs can be resized and repositioned in Unity.**
