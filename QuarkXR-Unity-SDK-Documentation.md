@@ -79,4 +79,4 @@ The SDK currently only supports streaming FullHD resolution (1920 x 1080). An up
 
 **Resizing or moving the screen in VR.**
 
-Each game object included in the prefabs can be resized and repositioned in runtime.
+Each game object included in the prefabs can be resized and repositioned at runtime.
