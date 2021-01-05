@@ -138,3 +138,5 @@ Example:
     {
         quarkXRPlugin.RemoteTypeKeyboardChar(character);
     }
+
+**Note: We recommend using RemoteTypeKeyboardChar to type any Unicode character in a text field. If needed, RemotePressKeyboardKey can be used to press any keyboard key on the remote server, including modifier, menu or function keys.**
