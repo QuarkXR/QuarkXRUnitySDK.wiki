@@ -65,6 +65,12 @@ Each sample project can connect to the QuarkVR Server. Make sure that the client
 
 Make sure the Server and Client are connected to the same network. The QuarkVR server adds all required firewall rules during installation. If the issue persists, try running the installer again, or temporarily disabling the firewall.
 
+**I have an NVIDIA/AMD GPU, but the QuarkXR Server displays an error.**
+
+Some laptops and all-in-one PCs that have an NVIDIA or AMD GPU would still use the integrated graphics by default. You need to make sure the discrete GPU is used instead. Here's an example of how to configure this for NVIDIA cards:
+
+![NVIDIA Control Panel](https://uploads-ssl.webflow.com/5abb3698d4eb8859528d84c7/605fac54ac9d0360311aab9d_9Tzu3GL.png)
+
 **I don’t see a mouse cursor.**
 
 Currently, only the WGC provider can render the mouse cursor. You can change capture options by right clicking the notification area icon, and selecting Providers->WGC. See the ["Connecting to a QuarkXR Server"](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXR-Unity-SDK-Documentation#connecting-to-a-quarkxr-server) section.
