@@ -67,7 +67,7 @@ Make sure the Server and Client are connected to the same network. The QuarkVR s
 
 **I have an NVIDIA/AMD GPU, but the QuarkXR Server displays an error.**
 
-Some laptops and all-in-one PCs that have an NVIDIA or AMD GPU would still use the integrated graphics by default. You need to make sure the discrete GPU is used instead. Here's an example of how to configure this for NVIDIA cards:
+Some laptops and all-in-one PCs that have an NVIDIA or AMD GPU would still use the integrated graphics by default. You need to make sure the discrete GPU is used instead. This is done through NVIDIA Control Panel or [AMD Radeon Settings](https://www.amd.com/en/support/kb/faq/dh-017). Here's an example of how to configure this for NVIDIA cards:
 
 ![NVIDIA Control Panel](https://uploads-ssl.webflow.com/5abb3698d4eb8859528d84c7/605fac54ac9d0360311aab9d_9Tzu3GL.png)
 
