@@ -39,7 +39,7 @@ QuarkXR Unity SDK includes sample projects for the following platforms
 
 [ConnectivityAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)#connectivityapi)and [RemoteUserInputAPI](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)#remoteuserinputapi) can be accessed via [QuarkXRClientPlugin.cs](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXRClientPlugin-Script-(ConnectivityAPI-and-RemoteUserInputAPI)) which also can be found under \Sample Project\Assets\QuarkXRClientPlugin\Common\Scripts.
 
-## Connecting to a QuarkVR Server
+## Connecting to a QuarkXR Server
 
 In the **QuarkXRUnitySDK** repository you will also find **QuarkVRStandaloneInstaller.msi** which installs the QuarkVR Server on a Windows 10 PC (64 bit only). Run the .msi file and follow the instructions. The default installation directory is “C:\Program Files\QuarkXR\Standalone\Server”. When you launch the QuarkVR Server, a grey dot appears in the notification area. 
 
@@ -74,6 +74,8 @@ Some laptops and all-in-one PCs that have an NVIDIA or AMD GPU would still use t
 **I don’t see a mouse cursor.**
 
 Currently, only the WGC provider can render the mouse cursor. You can change capture options by right clicking the notification area icon, and selecting Providers->WGC. See the ["Connecting to a QuarkXR Server"](https://github.com/QuarkXR/QuarkXRUnitySDK/wiki/QuarkXR-Unity-SDK-Documentation#connecting-to-a-quarkxr-server) section.
+
+Note: Changing providers requires disconnecting from the server, and connecting again to take effect.
 
 **I can’t click on the screen using the Quest controllers.**
 
